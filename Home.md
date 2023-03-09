@@ -6,3 +6,5 @@ Welcome to the Symantec wiki!
 [Symantec CloudSoc admin portal](https://app.eu.elastica.net/)
 
 [Email security cloud](https://identity.symanteccloud.com/Logon)
+
+[Symantec Workload protection](https://scwp.securitycloud.symantec.com/webportal/#/cloud/welcome)
