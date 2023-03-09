@@ -10,3 +10,5 @@ Welcome to the Symantec wiki!
 [Symantec Workload protection](https://scwp.securitycloud.symantec.com/webportal/#/cloud/welcome)
 
 [Symantec Web security Service](https://portal.threatpulse.com/login.jsp)
+
+[Symantec Cloud management portal](https://cmp.protect.broadcom.com/#/home)
