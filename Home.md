@@ -11,4 +11,4 @@ Welcome to the Symantec wiki!
 
 [Symantec Web security Service](https://portal.threatpulse.com/login.jsp)
 
-[Symantec Cloud management portal](https://cmp.protect.broadcom.com/#/home)
+[Symantec Cloud DLP management portal](https://cmp.protect.broadcom.com/#/home)
