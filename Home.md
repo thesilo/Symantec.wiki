@@ -18,10 +18,12 @@ Welcome to the Symantec wiki!
 
 ### MX-settings
 
-Inbound relay:
+**Inbound relay:**
+
 cluster1.eu.messagelabs.com    priority 10
 
 cluster1a.eu.messagelabs.com  priority 20
  
-Outbound relay:
+**Outbound relay:**
+
 cluster1out.eu.messagelabs.com
