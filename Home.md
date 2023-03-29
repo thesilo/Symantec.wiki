@@ -13,7 +13,7 @@ Welcome to the Symantec wiki!
 
 [Symantec Cloud DLP management portal](https://cmp.protect.broadcom.com/#/home)
 
-# Email Security Cloud
+# Email Security.Cloud
 ## ESC Portals
 
 https://identity.symanteccloud.com/Logon
