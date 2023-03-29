@@ -12,3 +12,14 @@ Welcome to the Symantec wiki!
 [Symantec Web security Service](https://portal.threatpulse.com/login.jsp)
 
 [Symantec Cloud DLP management portal](https://cmp.protect.broadcom.com/#/home)
+
+# Email Security Cloud
+## Configuration
+
+### MX-settings
+
+cluster1.eu.messagelabs.com    priority 10
+cluster1a.eu.messagelabs.com  priority 20
+ 
+Outbound relay:
+cluster1out.eu.messagelabs.com
