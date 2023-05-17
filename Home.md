@@ -33,3 +33,12 @@ cluster1a.eu.messagelabs.com  priority 20
 **Outbound relay:**
 
 cluster1out.eu.messagelabs.com
+cluster4out.eu.messagelabs.com
+
+# Symantec Messaging Gateway
+### Timezone
+### Deployment type
+### Third party bad senders
+b.barracudacentral.org
+https://openphish.com/feed.txt
+https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt(IP only)
