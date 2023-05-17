@@ -47,3 +47,5 @@ https://openphish.com/feed.txt
 https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt(IP only)
 
 https://talosintelligence.com/documents/ip-blacklist (ip only)
+
+http://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt (Proofpoint ip only)
