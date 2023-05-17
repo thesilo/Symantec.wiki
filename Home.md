@@ -39,6 +39,11 @@ cluster4out.eu.messagelabs.com
 ### Timezone
 ### Deployment type
 ### Third party bad senders
+
 b.barracudacentral.org
+
 https://openphish.com/feed.txt
+
 https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt(IP only)
+
+https://talosintelligence.com/documents/ip-blacklist (ip only)
